@@ -1,11 +1,11 @@
 # CodeAlpha_Unemployment-Analysis-with-Python
 # 📊 Unemployment Analysis in India Using Python
-# 📌 Project Overview
+**📌 Project Overview**
 
 This project presents a comprehensive data-driven analysis of unemployment trends in India using Python. The objective is to examine unemployment rate patterns, evaluate the impact of the Covid-19 pandemic, identify seasonal variations, and generate insights that can support economic and social policy decisions.
 The analysis combines data cleaning, exploratory data analysis (EDA), and visualization techniques to uncover meaningful trends from real-world unemployment datasets.
 
-# 🎯 Objectives
+**🎯 Objectives**
 
 * Analyze unemployment rate data representing the percentage of unemployed individuals.
 
@@ -19,7 +19,7 @@ The analysis combines data cleaning, exploratory data analysis (EDA), and visual
 
 * Provide policy-oriented insights based on analytical findings.
 
-# 🛠️ Tools & Technologies Used
+**🛠️ Tools & Technologies Used**
 
 * Python
 
@@ -33,7 +33,7 @@ The analysis combines data cleaning, exploratory data analysis (EDA), and visual
 
 * Google Colab – Development environment
 
-# 📂 Dataset Information
+**📂 Dataset Information**
 
 * The project uses two datasets:
 
@@ -41,7 +41,7 @@ The analysis combines data cleaning, exploratory data analysis (EDA), and visual
 
 * Unemployment_Rate_upto_11_2020.csv
 
-# The datasets include:
+**The datasets include:**
 
 * Region (State)
 
@@ -55,33 +55,33 @@ The analysis combines data cleaning, exploratory data analysis (EDA), and visual
 
 * Area (Urban/Rural)
 
-# 📈 Key Analysis Performed
+**📈 Key Analysis Performed**
 
-# 1️⃣ Overall Unemployment Trend
+**1️⃣ Overall Unemployment Trend**
 
 A time-series line chart was created to analyze the national unemployment trend over time.
 
-# 2️⃣ State-wise Comparison
+**2️⃣ State-wise Comparison**
 
 A bar chart was used to compare average unemployment rates across states to identify high and low unemployment regions.
 
-# 3️⃣ Covid-19 Impact Analysis
+**3️⃣ Covid-19 Impact Analysis**
 
 The project examines unemployment rates during the Covid-19 lockdown period and compares pre-pandemic and pandemic averages to measure economic disruption.
 
-# 4️⃣ Seasonal Trend Analysis
+**4️⃣ Seasonal Trend Analysis**
 
 Monthly patterns were analyzed to identify seasonal fluctuations in unemployment rates.
 
-# 5️⃣ Regional & Urban-Rural Comparison
+**5️⃣ Regional & Urban-Rural Comparison**
 
 The analysis highlights structural disparities across states and between urban and rural areas.
 
-# 6️⃣ Advanced Visualization
+**6️⃣ Advanced Visualization**
 
 A heatmap was generated to visually represent unemployment patterns across regions and months.
 
-# 🔎 Key Insights
+**🔎 Key Insights**
 
 * A significant spike in unemployment occurred during the Covid-19 lockdown period.
 
@@ -93,7 +93,7 @@ A heatmap was generated to visually represent unemployment patterns across regio
 
 * Post-lockdown recovery trends vary by region.
 
-# 🏛️ Policy Implications
+**🏛️ Policy Implications**
 
 * The findings emphasize the need for:
 
@@ -105,6 +105,6 @@ A heatmap was generated to visually represent unemployment patterns across regio
 
 * Designing data-driven economic response strategies
 
-# 📌 Conclusion
+**📌 Conclusion**
 
 This project demonstrates how data analytics and visualization techniques can provide valuable insights into labor market dynamics. By identifying trends, disruptions, and regional disparities, the analysis supports informed policy formulation and strategic economic planning.
